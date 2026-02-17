@@ -287,7 +287,7 @@ local content = Instance.new("Frame", main); content.Position = UDim2.fromOffset
 
 local function row(h) local r = Instance.new("Frame", content); r.Size = UDim2.new(1, 0, 0, h); r.BackgroundTransparency = 1; Instance.new("UIListLayout", r).FillDirection = Enum.FillDirection.Horizontal; r.UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center; r.UIListLayout.Padding = UDim.new(0, 10); return r end
 
-Instance.new("TextLabel", main).Size = UDim2.new(1, 0, 0, 80); main.TextLabel.Text = "SKELETON HUB"; main.TextLabel.Font = Enum.Font.GothamBold; main.TextLabel.TextSize = 35; main.TextLabel.TextColor3 = Color3.fromRGB(255, 105, 180); main.TextLabel.BackgroundTransparency = 1
+Instance.new("TextLabel", main).Size = UDim2.new(1, 0, 0, 80); main.TextLabel.Text = "Vale HUB"; main.TextLabel.Font = Enum.Font.GothamBold; main.TextLabel.TextSize = 35; main.TextLabel.TextColor3 = Color3.fromRGB(255, 105, 180); main.TextLabel.BackgroundTransparency = 1
 
 local r1 = row(60); createBtn(r1, "Steal Speed", true); createBtn(r1, "Pre-Grab", true); createBtn(r1, "Float Mode", true)
 
